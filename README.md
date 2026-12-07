@@ -1,47 +1,64 @@
-# Contact Management and web whatsapp messaging system
+# Wireless Notice Board with Speaker using GSM, Arduino & AWS ☁️📢
+
+This project combines embedded hardware and cloud software to build a **remote-controllable digital notice board** that receives messages via SMS or WhatsApp, displays them on an LCD, and announces them using voice output through a speaker.
+
+---
+
+## 🛠 Hardware Used
+- ESP32 or Arduino UNO
+- SIM800L GSM Module
+- 16x2 LCD Display
+- DFPlayer Mini (Audio Module)
+- Speaker (3W/5W)
+- Power Supply (5V Regulated)
+- Antenna, Breadboard, Jumper Wires
+
+---
+
+## ☁️ Cloud Services Used
+- **AWS Lex**: Voice/Text chatbot to capture user commands
+- **AWS Lambda**: Backend logic to handle input and trigger actions
+- **Amazon DynamoDB**: Stores message history and status
+- **Amazon SNS (via Twilio)**: Sends/receives WhatsApp messages
+- **AWS IoT Core**: MQTT-based device communication (optional extension)
+
+---
+
+## 🔁 System Workflow
+1. User sends a message via SMS or WhatsApp.
+2. The GSM module receives the SMS → ESP32/Arduino displays it on LCD.
+3. DFPlayer Mini plays the message using a pre-recorded audio file.
+4. WhatsApp-based users can also send dynamic text to be converted into announcements.
+5. All interactions can be logged in DynamoDB.
+
+---
+
+## 🧪 Example Commands
+- SMS: `"Notice: Test at 10AM in Lab-1"`
+- WhatsApp: `"Display meeting at 3PM"`
+- Lex Voice: `"Send notice to display"` → `"Show welcome message"`
 
 
-<ul><h2>Python:-</h2>
+---
 
-<ol>
-<li>Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically-typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented and functional programming.</li>
-</ol>
- </ul>
- 
- <ul><h2>Libraries:- (TK-inter)</h2>
- 
-<ol>
-<li>Tkinter is a Python binding to the Tk GUI toolkit. It is the standard Python interface to the Tk GUI toolkit, and is Python's de facto standard GUI. Tkinter is included with standard Linux, Microsoft Windows and macOS installs of Python. The name Tkinter comes from Tk interface.</li>
-</ol>
- </ul>
- 
-<!-- and that are the   -->
+## 📂 Project Structure
+| Folder         | Purpose                                    |
+|----------------|--------------------------------------------|
+| `arduino-code/` | Embedded firmware (.ino)                  |
+| `aws/`          | Lex, Lambda, SNS, IoT rules               |
+| `media/`        | Diagrams, prototype photos                |
+| `docs/`         | Final report (PDF)                        |
 
- <ul><h2>Installation:-</h2>
-<ol>
-<li>Python install:-<ul>>> On any Code editor = https://www.python.org/
+---
 
-<li>Visual Studio Code:-<ul>https://code.visualstudio.com/</ul></li>
- 
-<li>Jupyter:-<ul>https://jupyter.org/</ul></li>
+## 🧠 Future Scope
+- Multilingual support
+- Text-to-speech conversion using AWS Polly
+- Message scheduling via DynamoDB TTL
+- Enhanced web dashboard for control
 
-</ul></li>
- 
-<li>Pip install:-<ul>>> pip install pip = https://pypi.org/project/pip/</ul></li>
- 
-<li>TKinter install:-<ul>>> pip install tk = https://www.tutorialspoint.com/how-to-install-tkinter-in-python</ul></li>
- 
-<li>Login Whatsapp:-<ul>>> With QR Code = https://web.whatsapp.com/</ul></li>
-</ol>
- </ul>
- 
- <!--End the project for some time-->
- 
- <!--image-->
- 
- # Project screen shot
- 
- <img src="Screenshot 2022-12-20 093354.png" align="center">
- 
- 
- 
+---
+
+
+## 📜 License
+MIT
