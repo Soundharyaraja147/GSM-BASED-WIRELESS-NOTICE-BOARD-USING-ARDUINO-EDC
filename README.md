@@ -1,10 +1,13 @@
 # Wireless Notice Board with Speaker using GSM, Arduino & AWS ☁️📢
 
-This project combines embedded hardware and cloud software to build a **remote-controllable digital notice board** that receives messages via SMS or WhatsApp, displays them on an LCD, and announces them using voice output through a speaker.
+This project combines embedded hardware and cloud software to build a **remote-controllable digital notice board** that receives messages via SMS or WhatsApp, displays them on an LCD, and announces the text through a speaker.
 
 ---
 
 ## 🛠 Hardware Used
+
+![Hardware image](./hardwara%20image.jpeg)
+
 - ESP32 or Arduino UNO
 - SIM800L GSM Module
 - 16x2 LCD Display
